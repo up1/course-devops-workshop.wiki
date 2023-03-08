@@ -39,7 +39,7 @@ $minikube status
 $kubectl cluster-info
 $kubectl config view
 $kubectl get nodes
-$kubectl get pods --all-namespaces\
+$kubectl get pods --all-namespaces
 ```
 
 **List of addons**
