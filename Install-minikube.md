@@ -23,6 +23,15 @@ $apt-get install kubectl kubeadm kubectl -y
 $kubectl version
 ```
 
+## Install minikube in Mac M1/M2
+```
+$curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-darwin-arm64
+$sudo install minikube-darwin-arm64 /usr/local/bin/minikube
+$minikube start --driver=docker --alsologtostderr
+```
+
+## Start with minikube
+
 **Create k8s cluster in minikube**
 ```
 $minikube start --driver=none
@@ -37,11 +46,4 @@ $kubectl get pods --all-namespaces\
 ```
 $minikube addons list
 $minikube dashboard --url
-```
-
-## Install minikube in Mac M1/M2
-```
-$curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-darwin-arm64
-$sudo install minikube-darwin-arm64 /usr/local/bin/minikube
-$minikube start --driver=docker --alsologtostderr
 ```
