@@ -1,3 +1,6 @@
+## References
+* https://minikube.sigs.k8s.io/docs/start/
+
 ## Install minikube in Ubuntu
 ```
 $apt-get update -y
