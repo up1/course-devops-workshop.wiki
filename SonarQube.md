@@ -12,3 +12,23 @@ $ulimit -u 8192
 
 $docker container run -d -p 9000:9000 sonarqube:10.1.0-community
 ```
+
+## Config with java project
+
+File `sonar-project.properties`
+```
+sonar.projectKey=demo
+sonar.projectName=demo
+sonar.projectVersion=1.0
+
+sonar.sources=src
+sonar.java.source=src/main/java
+sonar.java.binaries=build/classes
+sonar.language=java
+sonar.sourceEncoding=UTF-8
+
+sonar.junit.reportPaths=build/test-results
+sonar.token=sqa_6f68be0a6691dcd789d95cf4546b29a181c01ffb
+sonar.login=admin
+sonar.password=xitgmLwmp
+```
