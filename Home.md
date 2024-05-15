@@ -22,5 +22,6 @@
     * [Clair](https://github.com/quay/clair)
     * [Trivy](https://trivy.dev/)
     * [GitLeak](https://github.com/gitleaks/gitleaks)
+    * [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/)
 * Text Editor
   * [VS Code](https://code.visualstudio.com/)
