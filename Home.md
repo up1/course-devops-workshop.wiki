@@ -17,5 +17,10 @@
   * [Harbor](https://goharbor.io/)
 * CI/CD
   * [Jenkins](https://www.jenkins.io/)
+* Security
+  * Container scanning
+    * [Clair](https://github.com/quay/clair)
+    * [Trivy](https://trivy.dev/)
+    * [GitLeak](https://github.com/gitleaks/gitleaks)
 * Text Editor
   * [VS Code](https://code.visualstudio.com/)
