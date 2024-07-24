@@ -10,7 +10,7 @@
   * [Git](https://git-scm.com/)
   * สมัครสมาชิกที่ [GitHub](https://github.com/)
 * Static Code Analysis
-  * [SonarQube Community](https://www.sonarqube.org/downloads/)
+  * [SonarQube Community Edition](https://www.sonarqube.org/downloads/)
   * [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 * Artifact server
   * [Nexus repository oss](https://www.sonatype.com/nexus/repository-oss)
