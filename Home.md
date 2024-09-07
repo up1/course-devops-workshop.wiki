@@ -96,3 +96,9 @@ Get node in K8s cluster
 ```
 $kubectl get node
 ```
+
+### Trouble shooting => Delete all before start installation process
+```
+$minikube delete --all --purge
+```
+
