@@ -85,16 +85,28 @@ $minikube start
 🏃  Updating the running qemu2 "minikube" VM ...
 ❗  Image was not built for the current minikube version. To resolve this you can delete and recreate your minikube cluster using the latest images. Expected minikube version: v1.31.0 -> Actual minikube version: v1.33.1
 🐳  Preparing Kubernetes v1.30.0 on Docker 24.0.4 ...-
+...
+Done! kubectl is now configured to use "minikube" cluster and "default" namespace by default
 ```
 
 Check status
 ```
 $minikube status
+
+minikube
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
 ```
 
 Get node in K8s cluster
 ```
 $kubectl get node
+
+NAME       STATUS   ROLES           AGE   VERSION
+minikube   Ready    control-plane   16m   v1.30.0
 ```
 
 ### Trouble shooting => Delete all before start installation process
