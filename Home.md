@@ -1,8 +1,8 @@
 ##  Software requirements
-* Docker
+* **Docker** (required)
   * [Docker](https://www.docker.com/get-started)
   * สมัครสมาชิกที่ [Docker Hub](https://hub.docker.com/)
-* Kubernetes
+* **Kubernetes** (required)
   * [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
   * [minikube](https://minikube.sigs.k8s.io/docs/start/)
   * [Helm](https://helm.sh/)
@@ -65,4 +65,34 @@ Server: Docker Desktop 4.32.0 (157355)
  docker-init:
   Version:          0.19.0
   GitCommit:        de40ad0
+```
+
+### 2. miniKube
+```
+$minikune version
+
+minikube version: v1.33.1
+commit: 5883c09216182566a63dff4c326a6fc9ed2982ff
+```
+
+Create cluster
+```
+$minikube start
+
+😄  minikube v1.33.1 on Darwin 14.6.1 (arm64)
+✨  Using the qemu2 driver based on existing profile
+👍  Starting "minikube" primary control-plane node in "minikube" cluster
+🏃  Updating the running qemu2 "minikube" VM ...
+❗  Image was not built for the current minikube version. To resolve this you can delete and recreate your minikube cluster using the latest images. Expected minikube version: v1.31.0 -> Actual minikube version: v1.33.1
+🐳  Preparing Kubernetes v1.30.0 on Docker 24.0.4 ...-
+```
+
+Check status
+```
+$minikube status
+```
+
+Get node in K8s cluster
+```
+$kubectl get node
 ```
