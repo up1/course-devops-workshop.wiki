@@ -6,10 +6,10 @@
   * [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
   * [minikube](https://minikube.sigs.k8s.io/docs/start/)
   * [Helm](https://helm.sh/)
-* Version Control System (required)
+* **Version Control System** (required)
   * [Git](https://git-scm.com/)
   * สมัครสมาชิกที่ [GitHub](https://github.com/)
-* CI/CD (required)
+* **CI/CD** (required)
   * [Jenkins](https://www.jenkins.io/)
     * WAR file
   * [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
