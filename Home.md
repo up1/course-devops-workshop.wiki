@@ -11,7 +11,7 @@
   * สมัครสมาชิกที่ [GitHub](https://github.com/)
 * **CI/CD** (required)
   * [Jenkins](https://www.jenkins.io/)
-    * WAR file
+    * [WAR file](https://www.jenkins.io/doc/book/installing/war-file/)
   * [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 * Static Code Analysis
   * [SonarQube Community Edition](https://www.sonarqube.org/downloads/)
