@@ -32,5 +32,5 @@ $curl -X "POST" "http://178.128.113.160:8081/api/v1/bom" \
      -F "autoCreate=true" \
      -F "projectName=demo" \
      -F "projectVersion=1.0" \
-     -F "bom=@demo.json"
+     -F "bom=@3.json"
 ```
