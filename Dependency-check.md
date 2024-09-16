@@ -28,7 +28,7 @@ $syft somkiat/backend:1.0 -o cyclonedx-json --file 3.json
 ```
 $curl -X "POST" "http://178.128.113.160:8081/api/v1/bom" \
      -H 'Content-Type: multipart/form-data' \
-     -H "X-Api-Key: odt_KsW3savCv0j5WQZetxC8DS9r4e5iDPdZ" \
+     -H "X-Api-Key: xxx" \
      -F "autoCreate=false" \
      -F "projectName=demo" \
      -F "bom=@3.json"
