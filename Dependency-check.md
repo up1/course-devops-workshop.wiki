@@ -14,9 +14,9 @@ Login to system
   * user=admin
   * password=admin
 
-## Export SBoM from Docker image with Docker sbom
+## Export SBoM from Docker image with [syft](https://github.com/anchore/syft)
 ```
-$docker sbom --format cyclonedx-json somkiat/backend:1.0 -o demo.json
+$syft somkiat/backend:1.0 -o cyclonedx-json --file 3.json
 ```
 
 ## Send SBoM file to [Dependency track via API](https://docs.dependencytrack.org/usage/cicd/)
@@ -27,10 +27,9 @@ $docker sbom --format cyclonedx-json somkiat/backend:1.0 -o demo.json
 ### Send data to API
 ```
 $curl -X "POST" "http://178.128.113.160:8081/api/v1/bom" \
-     -H 'Content-Type: application/json' \
+     -H 'Content-Type: multipart/form-data' \
      -H "X-Api-Key: odt_KsW3savCv0j5WQZetxC8DS9r4e5iDPdZ" \
-     -F "autoCreate=true" \
+     -F "autoCreate=false" \
      -F "projectName=demo" \
-     -F "projectVersion=1.0" \
      -F "bom=@3.json"
 ```
