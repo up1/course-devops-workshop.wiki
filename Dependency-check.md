@@ -3,9 +3,9 @@
   * Docker image
 * [Dependency Track](https://docs.dependencytrack.org/getting-started/deploy-docker/)
 
-## Install Dependency Track
+## [Install Dependency Track](https://docs.dependencytrack.org/getting-started/deploy-docker/)
 ```
-$https://docs.dependencytrack.org/getting-started/deploy-docker/
+$curl -LO https://dependencytrack.org/docker-compose.yml
 $docker compose up -d
 ```
 
