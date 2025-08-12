@@ -13,6 +13,8 @@
   * [Jenkins](https://www.jenkins.io/)
     * [WAR file](https://www.jenkins.io/doc/book/installing/war-file/)
   * [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+* **Text Editor** (required)
+  * [VS Code](https://code.visualstudio.com/)
 * Static Code Analysis
   * [SonarQube Community Edition](https://www.sonarqube.org/downloads/)
   * [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
@@ -25,8 +27,6 @@
     * [Trivy](https://trivy.dev/)
     * [GitLeak](https://github.com/gitleaks/gitleaks)
     * [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/)
-* Text Editor
-  * [VS Code](https://code.visualstudio.com/)
 
 
 ## การตรวจสอบ
