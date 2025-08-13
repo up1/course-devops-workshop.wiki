@@ -88,7 +88,7 @@ Answer: A
 
 Answer: D
 
-## 12. Which commands lists all running Docker containers?
+## 12. Which commands lists all running Docker containers ?
 * A. docker images
 * B. docker container ps -a
 * C. docker container ps
@@ -96,11 +96,11 @@ Answer: D
 
 Answer: C, D
 
-## 13. TODO
-* A.
-* B.
-* C.
-* D. 
+## 13. How do you persist data in a Docker container beyond the container's lifecycle ?
+* A. By using Docker volumes
+* B. By increasing the container's memory limit
+* C. By committing the container changes to a new image
+* D. Data is always persistent by default
 
 Answer: All
 
