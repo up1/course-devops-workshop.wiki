@@ -24,45 +24,45 @@ Answer: All
 
 Answer: All
 
-## 4. TODO
-* A.
-* B.
-* C.
-* D. 
+## 4. What are the anti-patterns of DevOps ?
+* A. DevOps is a process
+* B. We need a separate DevOps group
+* C. DevOps will solve all our problems
+* D. DevOps means Developers Managing Production
 
 Answer: All
 
-## 5. TODO
-* A.
-* B.
-* C.
-* D. 
+## 5. Which one of the following methodologies does least impact the establishment of DevOps ?
+* A. Lean Manufacturing
+* B. Agile Software Delivery
+* C. Waterfall Software Delivery
+* D. Continuous Software Delivery
 
 Answer: All
 
-## 6. TODO
-* A.
-* B.
-* C.
-* D. 
+## 6. In typical IT organizations why is there a typical conflict between development and operation team?
+* A. They come from different backgrounds
+* B. Development team knows more about software products and services
+* C. Operations team knows more about test and production environments
+* D. They have conflicting business goals and priorities
 
-Answer: All
+Answer: D
 
-## 7. TODO
-* A.
-* B.
-* C.
-* D. 
+## 7. Which one of the following statements about DevOps is incorrect ?
+* A. DevOps is only suitable for start-up companies
+* B. DevOps is suitable for brownfield software products and services
+* C. DevOps is suitable for greenfield software products and services
+* D. Some of the most exemplary DevOps initiatives started in companies with giant and mature IT organizations
 
-Answer: All
+Answer: A
 
-## 8. TODO
-* A.
-* B.
-* C.
-* D. 
+## 8. Which one of following release patterns does not enable you to do low risk DevOps code deployments in your production systems ?
+* A. Canary Deployment Pattern (The Dark Launch)
+* B. Blue-Green Deployment Pattern
+* C. Cluster Immune System Release Pattern
+* D. Big bang code deployments of fully tested and validated releases
 
-Answer: All
+Answer: D
 
 ## 9. TODO
 * A.
