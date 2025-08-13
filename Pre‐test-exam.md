@@ -64,13 +64,13 @@ Answer: A
 
 Answer: D
 
-## 9. TODO
-* A.
-* B.
-* C.
-* D. 
+## 9. What is the primary function of a Dockerfile ?
+* A. To define the steps to create a Docker image
+* B. To run a container from an existing image
+* C. To connect to the Docker Hub registry
+* D. To manage multiple containers at once
 
-Answer: All
+Answer: A
 
 ## 10. TODO
 * A.
