@@ -72,13 +72,13 @@ Answer: D
 
 Answer: A
 
-## 10. TODO
-* A.
-* B.
-* C.
-* D. 
+## 10. Which command is used to build a Docker image from a Dockerfile ?
+* A. docker build -t my-image .
+* B. docker make -t my-image .
+* C. docker create image
+* D. docker run build .
 
-Answer: All
+Answer: A
 
 ## 11. TODO
 * A.
