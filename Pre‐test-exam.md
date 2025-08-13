@@ -79,3 +79,83 @@ Answer: All
 * D. 
 
 Answer: All
+
+## 11. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 12. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 13. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 14. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 15. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 16. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 17. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 18. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 19. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
+
+## 20. TODO
+* A.
+* B.
+* C.
+* D. 
+
+Answer: All
