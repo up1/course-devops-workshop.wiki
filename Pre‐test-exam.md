@@ -102,15 +102,15 @@ Answer: C, D
 * C. By committing the container changes to a new image
 * D. Data is always persistent by default
 
-Answer: All
+Answer: A
 
-## 14. TODO
-* A.
-* B.
-* C.
-* D. 
+## 14. What is the purpose of Docker Compose ?
+* A. To build single, simple Docker images
+* B. To optimize the size of Docker images
+* C. To define and run multi-container Docker applications
+* D. To manage a single container's lifecycle
 
-Answer: All
+Answer: C
 
 ## 15. TODO
 * A.
