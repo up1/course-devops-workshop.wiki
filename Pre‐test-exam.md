@@ -112,21 +112,21 @@ Answer: A
 
 Answer: C
 
-## 15. TODO
-* A.
-* B.
-* C.
-* D. 
+## 15. Which Docker network driver allows containers to communicate with each other by name on the same Docker host ?
+* A. overlay
+* B. host
+* C. bridge
+* D. none
 
-Answer: All
+Answer: C
 
-## 16. TODO
-* A.
-* B.
-* C.
-* D. 
+## 16. What does the `EXPOSE` instruction in a Dockerfile do ?
+* A. It connects the container to an external network
+* B. It publishes the port to the host machine
+* C. It documents which ports the containerized application uses
+* D. It forces the container to only accept connections on that port
 
-Answer: All
+Answer: C
 
 ## 17. TODO
 * A.
