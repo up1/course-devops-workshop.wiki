@@ -136,13 +136,13 @@ Answer: C
 
 Answer: A
 
-## 18. TODO
-* A.
-* B.
-* C.
-* D. 
+## 18. In a Dockerfile, what is the difference between `COPY` and `ADD` ?
+* A. `ADD` can automatically extract tar files, while `COPY` cannot
+* B. There is no difference
+* C. `COPY` can fetch remote URLs, but `ADD` cannot
+* D. `COPY` creates a new layer, but `ADD` does not
 
-Answer: All
+Answer: A
 
 ## 19. TODO
 * A.
