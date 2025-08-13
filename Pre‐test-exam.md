@@ -152,10 +152,10 @@ Answer: A
 
 Answer: C
 
-## 20. TODO
-* A.
-* B.
-* C.
-* D. 
+## 20. What is the purpose of the `.dockerignore` file ?
+* A. To specify which Docker images to ignore when pushing to a registry
+* B. To list containers that should not be started
+* C. To configure runtime options for a container
+* D. To prevent certain local files and directories from being copied into the Docker image
 
-Answer: All
+Answer: D
