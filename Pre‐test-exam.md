@@ -128,13 +128,13 @@ Answer: C
 
 Answer: C
 
-## 17. TODO
-* A.
-* B.
-* C.
-* D. 
+## 17. How can you reduce the size of a Docker image ?
+* A. By using a single RUN instruction for all commands
+* B. By using a larger base image
+* C. By storing application data inside the image
+* D. By installing unnecessary packages for debugging
 
-Answer: All
+Answer: A
 
 ## 18. TODO
 * A.
