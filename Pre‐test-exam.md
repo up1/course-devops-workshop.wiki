@@ -80,21 +80,21 @@ Answer: A
 
 Answer: A
 
-## 11. TODO
-* A.
-* B.
-* C.
-* D. 
+## 11. What is the difference between a Docker image and a Docker container ?
+* A. There is no difference; the terms are interchangeable
+* B. An image is a running instance of a container.
+* C. An image is stored on the host, while a container is stored in the cloud
+* D. A container is a running instance of an image
 
-Answer: All
+Answer: D
 
-## 12. TODO
-* A.
-* B.
-* C.
-* D. 
+## 12. Which commands lists all running Docker containers?
+* A. docker images
+* B. docker container ps -a
+* C. docker container ps
+* D. docker ps
 
-Answer: All
+Answer: C, D
 
 ## 13. TODO
 * A.
