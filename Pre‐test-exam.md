@@ -144,13 +144,13 @@ Answer: A
 
 Answer: A
 
-## 19. TODO
-* A.
-* B.
-* C.
-* D. 
+## 19. What is the concept of 'layers' in a Docker image ?
+* A. The networking configuration of a container
+* B. Security boundaries within a running container
+* C. Each instruction in a Dockerfile creates a read-only layer in the image
+* D. Different versions of the Docker image
 
-Answer: All
+Answer: C
 
 ## 20. TODO
 * A.
