@@ -42,3 +42,9 @@ Default password
 ```
 $docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 ```
+
+## 3. Start runner
+* Go to menu => settings -> ci_cd#js-runners-settings
+* Copy Registration token
+* [Reference to install runner](https://docs.gitlab.com/runner/register/?tab=Docker)
+
