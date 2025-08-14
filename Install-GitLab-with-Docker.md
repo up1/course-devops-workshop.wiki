@@ -4,7 +4,8 @@
   * GitLab server => memory 8+gb
   * Gitlab runner => memory 4+gb
 
-## 1. File `docker-compose.yml`
+## 1. Start GitLab Server with Docker compose
+File `docker-compose.yml`
 ```
 services:
   gitlab:
@@ -45,6 +46,8 @@ Default password
 ```
 $docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 ```
+
+Try to create project/repository
 
 ## 3. Start runner
 * Go to menu => settings -> ci_cd#js-runners-settings
