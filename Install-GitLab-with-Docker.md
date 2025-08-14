@@ -49,3 +49,38 @@ $docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 * Copy Registration token
 * [Reference to install runner](https://docs.gitlab.com/runner/register/?tab=Docker)
 
+
+```
+$docker run -d --name gitlab-runner --restart always \
+  -v /srv/gitlab-runner/config:/etc/gitlab-runner \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  gitlab/gitlab-runner:latest
+
+
+$docker exec -it gitlab-runner gitlab-runner register
+```
+
+Create in server
+```
+# Download the binary for your system
+sudo curl -L --output /usr/local/bin/gitlab-runner https://gitlab-runner-downloads.s3.amazonaws.com/latest/binaries/gitlab-runner-linux-amd64
+
+# Give it permission to execute
+sudo chmod +x /usr/local/bin/gitlab-runner
+
+# Create a GitLab Runner user
+sudo useradd --comment 'GitLab Runner' --create-home gitlab-runner --shell /bin/bash
+
+# Install and run as a service
+sudo gitlab-runner install --user=gitlab-runner --working-directory=/home/gitlab-runner
+sudo gitlab-runner start
+
+# If using a `deb` package based distribution
+curl -s https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.deb.sh | sudo bash
+apt install -y gitlab-runner
+
+# If using an `rpm` package based distribution
+curl -s https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.rpm.sh | sudo bash
+dnf install -y gitlab-runner
+```
+
