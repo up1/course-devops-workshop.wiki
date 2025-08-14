@@ -75,12 +75,25 @@ sudo useradd --comment 'GitLab Runner' --create-home gitlab-runner --shell /bin/
 sudo gitlab-runner install --user=gitlab-runner --working-directory=/home/gitlab-runner
 sudo gitlab-runner start
 
-# If using a `deb` package based distribution
-curl -s https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.deb.sh | sudo bash
-apt install -y gitlab-runner
-
-# If using an `rpm` package based distribution
-curl -s https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.rpm.sh | sudo bash
-dnf install -y gitlab-runner
 ```
+
+Change permission
+```
+sudo usermod -aG docker gitlab-runner
+sudo chown root:docker /var/run/docker.sock
+sudo systemctl restart docker
+sudo systemctl restart gitlab-runner
+
+```
+
+## Next steps
+* Register and create runner with shell
+* Create pipeline
+```
+build-job:    
+  stage: build
+  script:
+    - docker compose up -d
+```
+
 
