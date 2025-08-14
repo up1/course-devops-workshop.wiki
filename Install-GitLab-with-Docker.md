@@ -52,16 +52,6 @@ $docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 * [Reference to install runner](https://docs.gitlab.com/runner/register/?tab=Docker)
 
 
-```
-$docker run -d --name gitlab-runner --restart always \
-  -v /srv/gitlab-runner/config:/etc/gitlab-runner \
-  -v /var/run/docker.sock:/var/run/docker.sock \
-  gitlab/gitlab-runner:latest
-
-
-$docker exec -it gitlab-runner gitlab-runner register
-```
-
 Create in server
 ```
 # Download the binary for your system
@@ -90,6 +80,11 @@ sudo systemctl restart gitlab-runner
 
 ## Next steps
 * Register and create runner with shell
+```
+$gitlab-runner register  --url http://128.199.84.199:8929  --token <token>
+```
+
+
 * Create pipeline
 ```
 build-job:    
