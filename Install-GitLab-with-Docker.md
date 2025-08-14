@@ -1,6 +1,8 @@
 # Install GitLab CE with Docker
 * [Docker](https://docs.gitlab.com/ee/install/docker/installation.html)
-* Memory 8+gb
+* 2 Servers
+  * GitLab server => memory 8+gb
+  * Gitlab runner => memory 4+gb
 
 ## 1. File `docker-compose.yml`
 ```
