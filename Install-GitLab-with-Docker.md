@@ -90,10 +90,32 @@ $gitlab-runner register  --url http://128.199.84.199:8929  --token <token>
 
 * Create pipeline
 ```
+stages:
+  - build
+  - push
+  - deploy
+
 build-job:    
   stage: build
   script:
+    - docker compose build
+  tags:
+    - docker
+
+push_job:
+  stage: push
+  script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD
+    - docker compose push
+  tags:
+    - docker
+
+deploy-job:    
+  stage: deploy
+  script:
     - docker compose up -d
+  tags:
+    - docker
 ```
 
 
