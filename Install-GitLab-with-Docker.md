@@ -81,6 +81,13 @@ sudo systemctl restart gitlab-runner
 
 ```
 
+Comment file `/home/gitlab-runner/.bash_logout`
+```
+sudo systemctl restart gitlab-runner
+```
+
+
+
 ## Next steps
 * Register and create runner with shell
 ```
